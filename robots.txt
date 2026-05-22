@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deanooooooooo.github.io/stoevident-buxton-site/sitemap.xml
